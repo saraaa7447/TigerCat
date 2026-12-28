@@ -33,6 +33,9 @@ These Neo features are not ported: the metrics bar, custom metrics (JSON
 sources), the Runner Gallery downloader, donations, onboarding, and the
 custom-runner editor.
 
+## Download
+Go to the releases tab or click [here](https://github.com/saraaa7447/TigerCat/releases/)
+
 ## Building
 
 ### On Tiger or Leopard (PowerPC + Intel)
