@@ -88,11 +88,9 @@ Runners/
 Then choose **Runner ▸ Reload Custom Runners**.
 
 ## License
-
-Apache License 2.0, the same as RunCat Neo. See `LICENSE`.
-
+Apache 2.0
 TigerCat is derived from RunCat Neo, Copyright 2026 Kyome22 (Takuto
-Nakamura). The runner artwork and translations come from RunCat Neo; the
-app icon is TigerCat's own. All source files were rewritten for this port
+Nakamura). The runner artwork and translations come from RunCat Neo, while the
+app icon is custom for TigerCat, made by me. All source files were rewritten for this port
 and are marked as derived works.
 TigerCat is not affiliated with or endorsed by the RunCat Neo authors.
