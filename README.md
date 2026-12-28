@@ -1,5 +1,7 @@
 # TigerCat
 
+<img width="214" height="75" alt="tigercat" src="https://github.com/user-attachments/assets/9efa2dfa-425c-4bd2-bdc4-84e6f3d420a6" />
+
 An unofficial native port of [RunCat Neo](https://github.com/runcat-dev/RunCatNeo)
 for **Mac OS X 10.4 Tiger and later**.
 
