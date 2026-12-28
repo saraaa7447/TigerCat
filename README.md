@@ -1,13 +1,12 @@
 # TigerCat
 
 An unofficial native port of [RunCat Neo](https://github.com/runcat-dev/RunCatNeo)
-for **Mac OS X 10.4 Tiger and later**, on PowerPC, Intel and Apple Silicon.
+for **Mac OS X 10.4 Tiger and later**.
 
 A cat (or one of seven other runners) runs in your menu bar. The busier
 your CPU, the faster it runs.
 
-RunCat Neo is written in Swift 6 and SwiftUI and needs macOS 26, so this port
-is a rewrite in Objective-C 1.0 and AppKit. It uses only APIs that exist on
+This port is a rewrite in Objective-C 1.0 and AppKit. It uses only APIs that exist on
 Tiger and looks up anything newer at run time.
 
 ## Features
